@@ -1,0 +1,10 @@
+{
+  "unit": "eV",
+  "method": "synthetic arithmetic demonstration, not a physical calculation",
+  "reference": "combined minus fragment A and fragment B; negative means lower relative to specified references",
+  "terms": [
+    {"label": "combined", "coefficient": 1, "energy": -12, "source": "synthetic value"},
+    {"label": "fragment-A", "coefficient": -1, "energy": -8, "source": "synthetic value"},
+    {"label": "fragment-B", "coefficient": -1, "energy": -3, "source": "synthetic value"}
+  ]
+}
